@@ -39,6 +39,7 @@ Joe Finberg (full name Joseph S. Finberg) studied physics and philosophy at Colu
 - Full list: https://joefinberg.dev/publications/
 
 ## Posts
+- [Merry Christmas](https://joefinberg.dev/posts/2026-12-25-merry-christmas/) (2026-12-25)
 - [A D-D reactivity calculator](https://joefinberg.dev/posts/2026-11-18-a-d-d-reactivity-calculator/) (2026-11-18)
 - [How to stop a fusion neutron](https://joefinberg.dev/posts/2026-11-18-how-to-stop-a-fusion-neutron/) (2026-11-18)
 - [An agent harness in six days](https://joefinberg.dev/posts/2026-09-29-an-agent-harness-in-six-days/) (2026-09-29)

@@ -1,18 +1,33 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-25",
   "books": [
     {
-      "title": "Industrial Policy for the United States: Winning the Competition for Good Jobs and High-Value Industries",
-      "author": "Marc Fasteau and Ian Fletcher",
-      "year": "2024"
+      "title": "The Gospel of Luke",
+      "author": "Luke the Evangelist",
+      "year": "c. 80–90"
     },
     {
-      "title": "My Year of Rest and Relaxation",
-      "author": "Ottessa Moshfegh",
-      "year": "2018"
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "year": "1843"
     }
   ],
   "history": [
+    {
+      "week": "2026-12-04",
+      "books": [
+        {
+          "title": "Industrial Policy for the United States: Winning the Competition for Good Jobs and High-Value Industries",
+          "author": "Marc Fasteau and Ian Fletcher",
+          "year": "2024"
+        },
+        {
+          "title": "My Year of Rest and Relaxation",
+          "author": "Ottessa Moshfegh",
+          "year": "2018"
+        }
+      ]
+    },
     {
       "week": "2026-11-18",
       "books": [
